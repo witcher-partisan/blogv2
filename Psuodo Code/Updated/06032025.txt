@@ -1,0 +1,229 @@
+Dr. Witcher Blog 
+================================
+
+
+
+------------------------------------------------------------
+1) Tech & Project Setup
+------------------------------------------------------------
+The site uses simple, clean HTML paired with one external CSS file.
+
+Required files:
+- index.html
+- about.html
+- contact.html
+- post1.html
+- post2.html
+- post3.html
+- style.css
+
+------------------------------------------------------------
+2) Shared Header & Footer (used on every page)
+------------------------------------------------------------
+
+Header:
+- Wrapper: site-header
+- Inner container: div.header-inner
+- Brand link: a.brand → index.html
+- Brand image: img.brand-logo (logo.jpg)
+- Title: “Dr. Witcher’s Blog 🧙‍♂️”
+- Navigation: nav.main-nav
+  Links:
+    - Home 🏡 → index.html
+    - About Me 🥸 → about.html
+    - Contact Us 📲 → contact.html
+- Add the class "active" only to the link of the current page.
+
+Footer:
+- Wrapper: site-footer
+- Inner container: div.footer-inner
+- Paragraph class: footer-note
+- Text:
+  “Disclaimer: Everything here is for demo purposes only. Created By: Dr. Witcher.”
+
+------------------------------------------------------------
+3) Global Theme Guidelines
+------------------------------------------------------------
+
+
+Reusable classes:
+- Layout: content-card, topic-layout, comparison-list, comparison-item
+- Home: post-cards-grid, post-card, post-meta, post-card-cta
+- Forms: form-card, post-form, form-row, form-actions
+- About/Contact: about-card, contact-layout
+
+Breakpoints:
+- Mobile: max-width 640px
+- Tablet: 641px–980px
+- Desktop: 980px+
+
+------------------------------------------------------------
+4) index.html (Home Page)
+------------------------------------------------------------
+Page structure:
+1. h2: Latest Posts
+2. div.post-cards-grid (3 cards on desktop)
+3. Horizontal rule
+4. Blog submission form section
+
+Post cards:
+- Entire card clickable via a.post-card-link
+- article.post-card
+  - Image wrapper
+  - Content:
+    - h3 title
+    - summary paragraph
+    - p.post-meta > small
+    - span.post-card-cta → “Click to read more”
+
+Card links:
+- Card 1 → post1.html
+- Card 2 → post2.html
+- Card 3 → post3.html
+
+Metadata:
+- Post 1: Views 1,842 | Likes 326 | Date Added 2026-02-28 | Added By Dr. Witcher
+- Post 2: Views 1,275 | Likes 241 | Date Added 2026-02-28 | Added By Dr. Witcher
+- Post 3: Views 1,559 | Likes 289 | Date Added 2026-02-28 | Added By Dr. Witcher
+
+Form section:
+- section.form-section
+- div.form-layout (2 columns on desktop)
+  - Left: div.form-card (form)
+  - Right: div.form-empty (blank)
+Fields:
+- Name
+- Email
+- Header
+- Highlights
+- Detailed description
+- Images (multiple)
+- Submit button
+
+------------------------------------------------------------
+5) about.html
+------------------------------------------------------------
+Main wrapper: section.about-section
+
+Inside:
+article.content-card.about-card
+- figure.about-figure with profile image + caption “Dr. Witcher”
+- div.about-content:
+  - Name, profession, personality
+  - “Short Bio” heading + bio text (use exact existing text)
+  - “Disclaimer” heading + notes
+
+------------------------------------------------------------
+6) contact.html
+------------------------------------------------------------
+Headings:
+- h1: Would like to Bring your ideas to reality ?
+- h3: Contact us now, and we will bring your idea to life,
+
+Main wrapper: section.contact-section
+
+Inside:
+div.content-card.contact-layout
+- Left:
+  - div.contact-form-wrap
+  - form.contact-form:
+    - Name
+    - Preferred contact method (Email / Phone / WhatsApp)
+    - Email
+    - Phone
+    - Idea textarea
+    - Submit button
+- Right:
+  - aside.contact-media with image
+
+------------------------------------------------------------
+7) post1.html — AI vs Human Being
+------------------------------------------------------------
+Main wrapper: article.content-card.post-article
+
+Top section:
+section.topic-layout
+- Left: explanatory text
+- Right: image
+
+Comparison section:
+section.comparison-section
+- Title: AI vs Human – Pros & Cons
+- div.comparison-list with items:
+  - Speed
+  - Accuracy
+  - Creativity
+  - Emotion
+  - Learning
+
+Bottom metadata:
+Views 1,842 | Likes 326 | Date Added 2026-02-28 | Added By Dr. Witcher
+
+------------------------------------------------------------
+8) post2.html — Web Development vs DevOps
+------------------------------------------------------------
+Same layout pattern as post1.
+
+Top content:
+- Web Development explanation + bullet points
+- DevOps explanation + bullet points
+- “Is learning only Web Development enough?” paragraph
+- Side image
+
+Comparison section:
+Title: Comparison – Web Dev Only vs Web Dev + DevOps
+Items:
+- Job Opportunities
+- Salary Potential
+- Skill Demand
+- Project Efficiency
+- Industry Relevance
+
+Bottom metadata:
+Views 1,275 | Likes 241 | Date Added 2026-02-28 | Added By Dr. Witcher
+
+------------------------------------------------------------
+9) post3.html — Cybersecurity vs Ethical Hacking
+------------------------------------------------------------
+Same layout pattern as previous posts.
+
+Top content:
+- What is Cybersecurity?
+- What is Ethical Hacking?
+- Why both are important?
+- Side image
+
+Comparison section:
+Title: Cybersecurity vs Ethical Hacking
+Items:
+- Goal
+- Approach
+- Tools
+- Outcome
+- Skillset
+
+Bottom metadata:
+Views 1,559 | Likes 289 | Date Added 2026-02-28 | Added By Dr. Witcher
+
+------------------------------------------------------------
+10) Styling Requirements
+------------------------------------------------------------
+- Header and footer should be compact and visually consistent.
+- Footer text centered.
+- Home cards:
+  - Same style for all three
+  - Grid: 3 desktop / 2 tablet / 1 mobile
+  - Image on top, text below
+  - Metadata visually distinct
+  - CTA has hover animation
+  - Entire card clickable
+- Forms:
+  - Clean, modern card style
+  - Rounded inputs, clear labels
+  - Visible focus ring
+  - Styled submit button with hover/focus
+- Post/About/Contact:
+  - No table layouts
+  - Semantic HTML
+  - Consistent card theme
+
